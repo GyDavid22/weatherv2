@@ -11,7 +11,7 @@ export interface ILocationResponse {
 };
 
 export const searchLocation = async (name: string) => {
-    const url = `http://api.openweathermap.org/geo/1.0/direct?q=${name},,&limit=5&appid=${API_KEY}`;
+    const url = `https://api.openweathermap.org/geo/1.0/direct?q=${name},,&limit=5&appid=${API_KEY}`;
     const res = await (await fetch(url, {
         method: 'GET',
     })).json() as ILocationResponse[];
