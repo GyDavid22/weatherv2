@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "weatherv2",
-    "slug": "weatherv2",
+    "name": "RNWeather",
+    "slug": "RNWeather",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/newicon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/newicon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -17,20 +17,23 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/newicon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
       "package": "com.gydavid22.weatherv2",
-      "permissions": ["INTERNET"]
+      "permissions": [
+        "INTERNET"
+      ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/newicon.png"
     },
     "extra": {
       "eas": {
-        "projectId": "ddc88f68-b20d-450a-abd6-5c21ebd4e5ff"
+        "projectId": "8f199218-26ea-4916-9a4e-240700a35857"
       }
-    }
+    },
+    "owner": "gydavid22"
   }
 }
