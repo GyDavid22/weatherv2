@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "RNWeather",
+    "slug": "RNWeather",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/newicon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/newicon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/newicon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.gydavid22.weatherv2",
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/newicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8f199218-26ea-4916-9a4e-240700a35857"
+      }
+    },
+    "owner": "gydavid22"
+  }
+}
